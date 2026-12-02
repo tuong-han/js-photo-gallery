@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Photo Gallery</title>
+	<link rel="stylesheet" href="css/styles.css">
+	<script src = "js/gallery.js"></script>
+</head>
+<body onload = "addTabIndex()">
+	<main>
+		<h1>Photo Gallery</h1>
+		<div id = "image">
+			Hover over an image below to display here.
+		</div>
+		
+		<div class = "image-gallery">
+			<img class = "preview" alt = "Body Scrub CEEL" src = "images/body-scrub.jpg" onmouseover = "upDate(this)" onmouseout = "unDo()" onfocus = "upDate(this)" onblur = "unDo()">
+			
+			<img class = "preview" alt = "Ela de Pure" src = "images/ela-de-pure.jpg" onmouseover = "upDate(this)" onmouseout = "unDo()" onfocus = "upDate(this)" onblur = "unDo()">
+			
+			<img class = "preview" src = "images/giulia-perera.jpg" alt = "Skin1004 toner" onmouseover = "upDate(this)" onmouseout = "unDo()" onfocus = "upDate(this)" onblur = "unDo()">
+
+			<img class = "preview" src = "images/joseon.jpg" alt = "Beauty of Joseon - Sunscreen" onmouseover = "upDate(this)" onmouseout = "unDo()" onfocus = "upDate(this)" onblur = "unDo()">
+
+			<img class = "preview" src = "images/michela-ampolo.jpg" alt = "Origins Nature-Infused Skincare" onmouseover = "upDate(this)" onmouseout = "unDo()" onfocus = "upDate(this)" onblur = "unDo()">
+
+			<img class = "preview" src = "images/the-ordinary-products.jpg" alt = "The Ordinary Products" onmouseover = "upDate(this)" onmouseout = "unDo()" onfocus = "upDate(this)" onblur = "unDo()">
+		</div>
+	</main>
+</body>
+</html>
